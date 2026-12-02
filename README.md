@@ -138,14 +138,14 @@ A curated list of the best open-source AI software synthesis & reverse engineeri
 
 ## SaaS / Hosted Platforms
 
+### Sector Overview & Market Dynamics
 
+The AI software engineering and code generation SaaS market is estimated at **$9.5 billion to $16.1 billion in 2026** (projected to reach $30B–$78B+ by the early-to-mid 2030s at a 23%–43% CAGR). The sector exhibits **moderate-to-high fragmentation**—while the top 5 players (including Microsoft/GitHub, Amazon, Google, and Anysphere/Cursor) capture roughly 52% of market share, the remaining ~48% is split across specialized AI-native IDEs, autonomous coding agents, prompt-to-app builders, and open-source alternatives rather than a single winner-take-all monopoly.
 
-* [Devin (Cognition AI)](https://devin.ai) - Autonomous cloud AI software engineer equipped with its own shell, code editor, and browser capable of planning, coding, debugging, and deploying full projects.
-
-* [Cursor](https://cursor.com) - AI-first code editor built on VS Code featuring Composer multi-file agents, Tab predictive edits, deep codebase indexing, and MCP support.
-
-* [Windsurf (Codeium)](https://windsurf.com) - Agentic IDE featuring Cascade deep codebase awareness, multi-file synthesis, terminal execution, and live preview workflows.
-
-* [Bolt.new (StackBlitz)](https://bolt.new) - Browser-based AI full-stack web development agent powered by WebContainers to prompt, run, edit, and deploy Node.js and React apps instantly.
-
-* [Lovable (formerly GPT Engineer App)](https://lovable.dev) - AI full-stack software synthesis platform turning natural-language prompts and designs into production React/Supabase web applications with GitHub sync.
+| Platform | Description | Pricing (Starting Tier) | Free Tier Limits | Company Size (Valuation / ARR) |
+| :--- | :--- | :--- | :--- | :--- |
+| [Cursor](https://cursor.com) | AI-first code editor built on VS Code featuring Composer multi-file agents, Tab predictive edits, deep codebase indexing, and MCP support. | Pro from **$20/mo** (Pro+ $60/mo, Ultra $200/mo, Teams $40/user/mo) | **Hobby ($0/mo):** Basic editor access with limited Tab autocomplete completions and a tightly constrained allowance of AI chat/agent requests. | **$60B** acquisition / **$29.3B** prior valuation (~**$4B ARR**) |
+| [Devin (Cognition AI)](https://devin.ai) | Autonomous cloud AI software engineer equipped with its own shell, code editor, and browser capable of planning, coding, debugging, and deploying full projects. | Pro from **$20/mo** (Team/higher usage tiers $80–$200+/mo) | **Free ($0/mo):** Unlimited basic Tab completions on Devin Desktop and entry-level local/free-mode sessions with no high-compute cloud ACU allowance. | **$48B** valuation (~**$900M–$1B ARR**) |
+| [Lovable](https://lovable.dev) | AI full-stack software synthesis platform turning natural-language prompts and designs into production React/Supabase web applications with GitHub sync. | Pro from **$25/mo** (100 monthly credits; Business from $50/mo) | **Free ($0/mo):** **5 daily build credits** capped at **30 credits/month** (non-rolling), public projects only, and `lovable.app` subdomain publishing. | **$13.3B** valuation (**$600M ARR**) |
+| [Windsurf (Codeium)](https://windsurf.com) | Agentic IDE featuring Cascade deep codebase awareness, multi-file synthesis, terminal execution, and live preview workflows. | Pro from **$15/mo** (Teams $35–$40+/user/mo, Max ~$200/mo) | **Free ($0/mo):** Unlimited standard Tab autocomplete completions and ~**5 multi-file Cascade flow/agent actions** per day/month. | **$2.4B–$3B** valuation / M&A (~**$100M ARR**) |
+| [Bolt.new (StackBlitz)](https://bolt.new) | Browser-based AI full-stack web development agent powered by WebContainers to prompt, run, edit, and deploy Node.js and React apps instantly. | Pro from **$25/mo** (10M tokens/mo; Teams $30/member/mo) | **Free ($0/mo):** **1M tokens/month** (capped at **300,000 tokens/day**), unlimited projects with Bolt branding and ~10 MB upload cap. | **$700M** valuation (**$40M+ ARR**) |
